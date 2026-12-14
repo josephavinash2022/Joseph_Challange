@@ -1,0 +1,41 @@
+pipeline {
+  agent any
+
+  tools {
+    nodejs 'NodeJS-20'
+  }
+
+  stages {
+    stage('Install & Typecheck') {
+      steps {
+        sh 'npm install'
+        sh 'npm run typecheck'
+      }
+    }
+
+    stage('API Contract Gate') {
+      steps {
+        sh 'npm run test:api'
+      }
+    }
+
+    stage('UI Smoke & Regression') {
+      steps {
+        sh 'npx playwright install chromium'
+        sh 'npx playwright test --project=setup --project=chromium'
+      }
+    }
+
+    stage('Failure Triage & Reports') {
+      steps {
+        sh 'npm run triage'
+      }
+    }
+  }
+
+  post {
+    always {
+      archiveArtifacts artifacts: 'playwright-report/**, allure-results/**, test-results/results.json', allowEmptyArchive: true
+    }
+  }
+}

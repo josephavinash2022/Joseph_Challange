@@ -1,0 +1,27 @@
+services:
+  finpay-app:
+    image: node:20-alpine
+    working_dir: /app
+    volumes:
+      - ./app:/app
+    command: node server.js
+    ports:
+      - "3100:3100"
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3100/health"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+  playwright-runner:
+    build: .
+    depends_on:
+      finpay-app:
+        condition: service_healthy
+    environment:
+      - BASE_URL=http://finpay-app:3100
+      - CI=true
+    volumes:
+      - ./playwright-report:/workspace/playwright-report
+      - ./allure-results:/workspace/allure-results
+    command: npx playwright test --project=setup --project=chromium --project=api

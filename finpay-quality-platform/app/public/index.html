@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FinPay Banking &amp; Retail Checkout Portal</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">FP</span>
+        <div>
+          <h1 class="brand-title">FinPay Portal</h1>
+          <p class="brand-subtitle">Banking &amp; Retail Commerce Platform</p>
+        </div>
+      </div>
+      <div id="user-controls" class="user-controls hidden">
+        <span id="welcome-user" data-testid="welcome-user"></span>
+        <button id="logout-btn" type="button" class="btn btn-secondary" data-testid="logout-btn">Sign Out</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <div id="status-banner" class="banner hidden" role="status" aria-live="polite" data-testid="status-banner"></div>
+    <div id="error-banner" class="banner banner-error hidden" role="alert" aria-live="assertive" data-testid="error-banner"></div>
+
+    <!-- Login View -->
+    <section id="login-section" class="card login-card" aria-labelledby="login-heading">
+      <h2 id="login-heading">Sign in to FinPay</h2>
+      <p class="muted">Use your banking &amp; retail member credentials to access accounts and checkout.</p>
+      <form id="login-form" novalidate>
+        <div class="form-group">
+          <label for="email-input">Email Address</label>
+          <input id="email-input" name="email" type="email" autocomplete="username" required placeholder="avinash@finpay.io" data-testid="email-input" />
+        </div>
+        <div class="form-group">
+          <label for="password-input">Password</label>
+          <input id="password-input" name="password" type="password" autocomplete="current-password" required placeholder="Enter password" data-testid="password-input" />
+        </div>
+        <button type="submit" class="btn btn-primary" data-testid="login-submit">Sign In</button>
+      </form>
+      <p class="hint">Demo account: <code>avinash@finpay.io</code> / <code>FinPay2026!</code></p>
+    </section>
+
+    <!-- Authenticated App View -->
+    <div id="portal-section" class="hidden">
+      <nav class="tabs" aria-label="Portal sections">
+        <button type="button" class="tab-btn active" data-tab="banking" data-testid="tab-banking">Banking &amp; Transfers</button>
+        <button type="button" class="tab-btn" data-tab="retail" data-testid="tab-retail">Retail Store &amp; Checkout (<span id="cart-count" data-testid="cart-count">0</span>)</button>
+        <button type="button" class="tab-btn" data-tab="ledger" data-testid="tab-ledger">Transaction Ledger</button>
+      </nav>
+
+      <!-- Banking Tab -->
+      <section id="tab-banking" class="tab-panel" aria-labelledby="accounts-heading">
+        <h2 id="accounts-heading">Account Overview</h2>
+        <div id="accounts-grid" class="grid-2" data-testid="accounts-grid"></div>
+
+        <div class="card mt-24">
+          <h3>Fund Transfer</h3>
+          <form id="transfer-form" class="transfer-grid" novalidate>
+            <div class="form-group">
+              <label for="from-account">From Account</label>
+              <select id="from-account" name="fromAccountId" data-testid="from-account"></select>
+            </div>
+            <div class="form-group">
+              <label for="to-account">To Account</label>
+              <select id="to-account" name="toAccountId" data-testid="to-account"></select>
+            </div>
+            <div class="form-group">
+              <label for="transfer-amount">Amount (USD)</label>
+              <input id="transfer-amount" name="amount" type="number" step="0.01" min="0.01" placeholder="250.00" data-testid="transfer-amount" />
+            </div>
+            <div class="form-group">
+              <label for="transfer-memo">Memo</label>
+              <input id="transfer-memo" name="memo" type="text" placeholder="Monthly savings transfer" data-testid="transfer-memo" />
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" data-testid="transfer-submit">Submit Transfer</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- Retail Checkout Tab -->
+      <section id="tab-retail" class="tab-panel hidden" aria-labelledby="catalog-heading">
+        <h2 id="catalog-heading">Retail Catalog</h2>
+        <div id="catalog-grid" class="grid-2" data-testid="catalog-grid"></div>
+
+        <div class="card mt-24">
+          <h3>Shopping Cart &amp; Checkout</h3>
+          <div id="cart-items" data-testid="cart-items">
+            <p class="muted">Your cart is currently empty.</p>
+          </div>
+          <form id="checkout-form" class="checkout-controls mt-16" novalidate>
+            <div class="form-group">
+              <label for="promo-input">Promo Code (optional)</label>
+              <input id="promo-input" name="promoCode" type="text" placeholder="SAVE10 or VIP25" data-testid="promo-input" />
+            </div>
+            <div class="checkout-summary">
+              <div>Subtotal: <strong id="cart-subtotal" data-testid="cart-subtotal">$0.00</strong></div>
+              <button type="submit" class="btn btn-primary" data-testid="checkout-submit">Pay from Primary Checking</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- Ledger Tab -->
+      <section id="tab-ledger" class="tab-panel hidden" aria-labelledby="ledger-heading">
+        <h2 id="ledger-heading">Transaction Ledger</h2>
+        <div class="card">
+          <table class="ledger-table" data-testid="ledger-table">
+            <thead>
+              <tr>
+                <th scope="col">ID</th>
+                <th scope="col">Type</th>
+                <th scope="col">Description</th>
+                <th scope="col">Amount</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody id="ledger-body" data-testid="ledger-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

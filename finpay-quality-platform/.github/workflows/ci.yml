@@ -1,0 +1,65 @@
+name: FinPay Quality Gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: '0 6 * * *' # Nightly cross-browser & load check
+
+jobs:
+  api-and-typecheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install
+      - run: npm run typecheck
+      - run: npm run test:api
+
+  ui-sharded:
+    needs: api-and-typecheck
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shardIndex: [1, 2]
+        shardTotal: [2]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - name: Run sharded Playwright UI tests
+        run: npx playwright test --project=setup --project=chromium --shard=${{ matrix.shardIndex }}/${{ matrix.shardTotal }}
+      - name: Run failure triage analyzer
+        if: always()
+        run: npm run triage
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: allure-results-${{ matrix.shardIndex }}
+          path: allure-results/
+
+  k6-performance:
+    if: github.event_name == 'schedule' || github.event_name == 'push'
+    needs: api-and-typecheck
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Start FinPay server
+        run: node app/server.js &
+      - name: Wait for health endpoint
+        run: npx wait-on http://127.0.0.1:3100/health
+      - uses: grafana/setup-k6-action@v1
+      - uses: grafana/run-k6-action@v1
+        with:
+          path: tests/performance/k6-load-test.js

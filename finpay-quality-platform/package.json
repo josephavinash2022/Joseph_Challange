@@ -1,0 +1,27 @@
+{
+  "name": "finpay-quality-platform",
+  "version": "1.0.0",
+  "description": "Full-stack FinTech Banking & Retail E-Commerce Quality Engineering Platform (Playwright TypeScript, REST/GraphQL API, k6 Performance, Docker, Allure, CI/CD)",
+  "scripts": {
+    "app:start": "node app/server.js",
+    "test:ui": "playwright test --project=chromium --project=firefox --project=webkit",
+    "test:smoke": "playwright test --grep @smoke --project=chromium",
+    "test:regression": "playwright test --grep @regression --project=chromium",
+    "test:api": "playwright test --project=api",
+    "test:a11y": "playwright test --grep @a11y --project=chromium",
+    "test:all": "playwright test --project=setup --project=chromium --project=api",
+    "report:html": "playwright show-report",
+    "report:allure": "npx allure generate allure-results --clean -o allure-report && npx allure open allure-report",
+    "triage": "npx tsx scripts/triage-failures.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@playwright/test": "^1.50.1",
+    "@types/node": "^20.17.19",
+    "allure-playwright": "^3.2.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3",
+    "zod": "^3.24.2"
+  }
+}
