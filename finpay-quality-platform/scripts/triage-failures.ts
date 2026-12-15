@@ -77,7 +77,7 @@ function main() {
   const report = JSON.parse(fs.readFileSync(reportPath, 'utf8')) as PlaywrightReport;
   const failures = collectFailures(report.suites);
 
-  console.log('=== FinPay Quality Execution Triage Summary ===');
+  console.log('=== Test Failure Triage Summary ===');
   console.log(JSON.stringify(report.stats ?? {}, null, 2));
 
   if (failures.length === 0) {
