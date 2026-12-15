@@ -1,27 +1,42 @@
-const toggle = document.querySelector(".menu-toggle");
-const nav = document.querySelector(".navigation");
-if (toggle && nav) {
-  toggle.addEventListener("click", () => {
-    const open = toggle.getAttribute("aria-expanded") === "true";
-    toggle.setAttribute("aria-expanded", String(!open));
-    nav.classList.toggle("open", !open);
-  });
-  nav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
-    nav.classList.remove("open");
-    toggle.setAttribute("aria-expanded", "false");
-  }));
-}
-const year = document.querySelector("#year");
-if (year) year.textContent = new Date().getFullYear();
+"use strict";
+
+const menuToggle = document.querySelector(".menu-toggle");
+const navigation = document.querySelector(".navigation");
+const copyButton = document.querySelector(".copy-email");
 const toast = document.querySelector(".toast");
-const copy = document.querySelector(".copy-email");
-if (copy && toast) copy.addEventListener("click", async () => {
-  try {
-    await navigator.clipboard.writeText("AvinashYeruva0@gmail.com");
-    toast.textContent = "Email address copied.";
-  } catch {
-    toast.textContent = "Copy unavailable — use the email link above.";
-  }
-  toast.classList.add("visible");
-  setTimeout(() => toast.classList.remove("visible"), 2400);
-});
+const yearEl = document.querySelector("#current-year");
+
+if (yearEl) {
+  yearEl.textContent = String(new Date().getFullYear());
+}
+
+if (menuToggle && navigation) {
+  menuToggle.addEventListener("click", () => {
+    const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+    menuToggle.setAttribute("aria-expanded", String(!isOpen));
+    navigation.classList.toggle("open", !isOpen);
+  });
+
+  navigation.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      menuToggle.setAttribute("aria-expanded", "false");
+      navigation.classList.remove("open");
+    });
+  });
+}
+
+if (copyButton && toast) {
+  let timer;
+  copyButton.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText("avinashyeruva541@gmail.com");
+      toast.textContent = "Email address copied.";
+      toast.classList.add("visible");
+      clearTimeout(timer);
+      timer = setTimeout(() => toast.classList.remove("visible"), 2200);
+    } catch {
+      toast.textContent = "Copy unavailable — use avinashyeruva541@gmail.com";
+      toast.classList.add("visible");
+    }
+  });
+}
