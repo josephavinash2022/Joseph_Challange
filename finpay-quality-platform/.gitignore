@@ -4,4 +4,6 @@ playwright-report/
 test-results/
 allure-results/
 allure-report/
+target/
+.vscode/
 .DS_Store
