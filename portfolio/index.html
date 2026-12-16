@@ -4,7 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#080d19" />
-  <meta name="description" content="Joseph Avinash Reddy Yeruva — Senior QA Automation Engineer & SDET with 12.2+ years across banking, retail, and healthcare." />
+  <meta name="description" content="Joseph Avinash Reddy Yeruva — Senior QA Automation Engineer & SDET with 12.2+ years across banking, retail e-commerce, and healthcare." />
+  <meta property="og:title" content="Joseph Avinash Reddy Yeruva — Senior QA Automation & SDET" />
+  <meta property="og:description" content="Playwright, TypeScript, REST/GraphQL APIs, performance testing, accessibility, and CI/CD quality gates." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://josephavinash2022.github.io/" />
+  <link rel="icon" href="files/favicon.svg" type="image/svg+xml" />
   <title>Joseph Avinash Reddy Yeruva — Senior QA Automation &amp; SDET</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -13,8 +18,10 @@
   <script src="script.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
   <header class="site-header">
-    <a class="wordmark" href="#home">JA<span>.</span></a>
+    <a class="wordmark" href="#home" aria-label="Joseph Avinash home">JA<span>.</span></a>
     <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
       <span></span><span></span>
     </button>
@@ -26,106 +33,150 @@
       <a class="nav-link" href="#projects">Projects</a>
       <a class="nav-link" href="#experience">Experience</a>
       <a class="nav-link" href="#contact">Contact</a>
+      <span class="nav-indicator" aria-hidden="true"></span>
     </nav>
     <a class="header-cta" href="#contact">Let’s connect ↗</a>
   </header>
 
-  <main>
+  <main id="main-content" tabindex="-1">
     <section class="hero section-wrap" id="home">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> SENIOR QA AUTOMATION ENGINEER · SDET</p>
+        <p class="eyebrow"><span class="status-dot"></span> SENIOR QA AUTOMATION ENGINEER · BANKING &amp; RETAIL</p>
         <p class="hero-intro">Hello, I’m</p>
         <h1>Joseph Avinash<br><span>Reddy Yeruva.</span></h1>
-        <h2>Building reliable quality gates<br>across <span>banking &amp; retail.</span></h2>
-        <p class="hero-description">Quality Engineering specialist with 12.2+ years of experience architecting Playwright (TypeScript/JS), Selenium, REST/GraphQL API, performance, and CI/CD test suites for PNC Bank, Tailored Brands, BCBS, Target, and Comerica Bank.</p>
+        <h2>Building reliable quality gates<br>and test suites <span>at scale.</span></h2>
+        <p class="hero-description">Senior Quality Engineering professional with 12.2+ years of experience across banking, retail e-commerce, and healthcare. Architected Playwright, Selenium, REST/GraphQL API, performance, and CI/CD frameworks for PNC Bank, Tailored Brands, BCBS, Target, and Comerica Bank.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#projects">Explore FinPay Project →</a>
           <a class="button button-secondary" href="files/Joseph_Avinash_Reddy_Yeruva_Resume.pdf" download>Download Resume ↓</a>
           <a class="button button-secondary" href="files/Portfolio_Results_Summary.pdf" download>Results Summary PDF ↓</a>
         </div>
-        <div class="social-links">
+        <div class="social-links" aria-label="Profile links">
           <a href="https://www.linkedin.com/in/avinash-reddy-/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
-          <a href="https://github.com/joseph12541/Joseph_Challange" target="_blank" rel="noopener noreferrer" aria-label="GitHub">⌘</a>
+          <a href="https://github.com/josephavinash2022" target="_blank" rel="noopener noreferrer" aria-label="GitHub">⌘</a>
           <a href="mailto:avinashyeruva541@gmail.com" aria-label="Email">✉</a>
           <span class="social-note"><span class="status-dot"></span> Open to Senior QA / SDET roles · Dallas, TX</span>
         </div>
       </div>
 
-      <div class="hero-visual">
-        <div class="portrait-ring">
-          <img src="files/avinash-profile.png" alt="Joseph Avinash Reddy Yeruva" class="hero-photo" />
-        </div>
-        <div class="stack-badges">
-          <div class="stack-pill"><strong>Playwright</strong><span>TypeScript / JS</span></div>
-          <div class="stack-pill"><strong>REST + GraphQL</strong><span>Zod / REST Assured</span></div>
-          <div class="stack-pill"><strong>CI/CD &amp; k6</strong><span>Actions / Jenkins / Docker</span></div>
+      <div class="hero-orbit-stage" aria-label="Joseph Avinash portrait and QA automation stack">
+        <svg class="orbit-svg" viewBox="0 0 540 530" aria-hidden="true">
+          <path class="orbit-arc" d="M 54 360 A 226 226 0 0 1 486 360" />
+          <path class="orbit-spoke" d="M 80 200 L 185 270 M 172 72 L 225 220 M 270 30 L 270 205 M 368 72 L 315 220 M 460 200 L 355 270" />
+        </svg>
+        <ul class="orbit-nodes" aria-label="Core automation technologies">
+          <li class="orbit-node node-1"><strong>Playwright</strong><span>E2E &amp; POM</span></li>
+          <li class="orbit-node node-2"><strong>TypeScript</strong><span>Strict types</span></li>
+          <li class="orbit-node node-3"><strong>REST + GraphQL</strong><span>Zod / API</span></li>
+          <li class="orbit-node node-4"><strong>CI/CD</strong><span>Actions / Jenkins</span></li>
+          <li class="orbit-node node-5"><strong>Docker</strong><span>Clean envs</span></li>
+          <li class="orbit-node node-6"><strong>k6 Load</strong><span>p95 &lt; 300ms</span></li>
+          <li class="orbit-node node-7"><strong>axe-core</strong><span>WCAG 2.1 AA</span></li>
+        </ul>
+        <div class="orbit-portrait-wrap">
+          <img src="files/avinash-profile.png" alt="Joseph Avinash Reddy Yeruva" fetchpriority="high" />
         </div>
       </div>
     </section>
 
-    <section class="proof-strip">
+    <section class="proof-strip" aria-label="Professional highlights">
       <div class="proof-inner">
         <div><strong>12.2<span>+</span></strong><small>Years in Quality Engineering</small></div>
         <div><strong>6</strong><small>Enterprise organizations</small></div>
-        <div><strong>19 / 19</strong><small>Verified FinPay suite checks</small></div>
+        <div><strong>19 / 19</strong><small>Verified FinPay checks (0 flaky)</small></div>
         <div><strong>3</strong><small>Certifications (ISTQB, Java, BDD)</small></div>
       </div>
     </section>
 
     <section class="content-section section-wrap" id="about">
       <div class="about-grid">
-        <div>
+        <div data-reveal>
           <div class="section-heading">
             <p class="eyebrow">01 / A LITTLE ABOUT ME</p>
             <h2>Developer roots.<br><span>Quality engineering focus.</span></h2>
           </div>
           <div class="engineering-path">
-            <div class="path-card"><span class="path-num">01</span><div><h3>Shift-left early</h3><p>Validate APIs, contracts, and critical user paths before code reaches staging.</p></div></div>
-            <div class="path-card"><span class="path-num">02</span><div><h3>Keep suites maintainable</h3><p>Modular Page Object Models, reusable auth state, and zero arbitrary sleeps.</p></div></div>
-            <div class="path-card"><span class="path-num">03</span><div><h3>Triage with clarity</h3><p>Separate real application defects from flaky environments with Allure &amp; trace logs.</p></div></div>
+            <div class="path-card"><span class="path-num">01</span><div><h3>Shift-left early</h3><p>Validate REST/GraphQL contracts and critical user flows on every pull request.</p></div></div>
+            <div class="path-card"><span class="path-num">02</span><div><h3>Keep suites maintainable</h3><p>Modular Page Object Models, reusable <code>storageState</code> auth, and zero arbitrary sleeps.</p></div></div>
+            <div class="path-card"><span class="path-num">03</span><div><h3>Triage with clarity</h3><p>Separate real application defects from flaky environments using traces and Allure analytics.</p></div></div>
           </div>
         </div>
-        <div class="about-content">
-          <p class="about-lede">I started in software development and unit testing before moving into quality engineering leadership across banking, retail e-commerce, and healthcare.</p>
-          <p>At PNC Bank and Comerica Bank, I focused on financial transaction accuracy, regulatory boundaries, and release-blocking CI/CD regression suites. At Tailored Brands and Target, I built cross-browser UI and performance coverage for high-traffic retail checkouts.</p>
-          <p>At BCBS, I led Playwright automation for healthcare member portals with HIPAA-relevant data checks and backend eligibility API validation.</p>
-          <a class="text-link" href="https://www.linkedin.com/in/avinash-reddy-/" target="_blank" rel="noopener noreferrer">View LinkedIn profile ↗</a>
+        <div class="about-content" data-reveal>
+          <p class="about-lede">I’m Joseph Avinash Reddy Yeruva — a Quality Engineering specialist who evolved from software development and unit testing into enterprise test architecture.</p>
+          <p>Across <strong>PNC Bank</strong> and <strong>Comerica Bank</strong>, I built automation for core financial transaction flows where accuracy, boundary validation, and regulatory ceilings matter. Across <strong>Tailored Brands</strong> and <strong>Target</strong>, I delivered cross-browser checkout coverage and load/reliability testing ahead of peak retail events.</p>
+          <p>At <strong>BCBS</strong>, I led Playwright JavaScript suites for healthcare member portals with HIPAA-relevant data checks and downstream claims API integration validation.</p>
+          <a class="text-link" href="https://www.linkedin.com/in/avinash-reddy-/" target="_blank" rel="noopener noreferrer">View full LinkedIn profile ↗</a>
         </div>
       </div>
     </section>
 
-    <section class="skills-section" id="skills">
+    <section class="alt-section" id="skills">
       <div class="section-wrap">
-        <div class="section-heading">
-          <p class="eyebrow">02 / MY TOOLKIT</p>
-          <h2>Built for the <span>full testing pyramid.</span></h2>
+        <div class="section-topline" data-reveal>
+          <div class="section-heading">
+            <p class="eyebrow">02 / MY TOOLKIT</p>
+            <h2>Built for the <span>full testing pyramid.</span></h2>
+          </div>
+          <p class="section-aside">Practical tooling across UI, API contracts, accessibility, load testing, and containerized CI/CD.</p>
         </div>
-        <div class="toolkit-details">
-          <div class="toolkit-card"><h3><span>01</span> UI &amp; Accessibility</h3><p>Playwright (TypeScript &amp; JavaScript), Selenium WebDriver, Cypress, Page Object Model, cross-browser matrices (Chromium/Firefox/WebKit), and @axe-core/playwright WCAG 2.1 AA scans.</p></div>
-          <div class="toolkit-card"><h3><span>02</span> API &amp; Contract Testing</h3><p>REST Assured, Playwright APIRequestContext, GraphQL, Postman, SOAP UI, Zod runtime schema validation, TestNG, JUnit, and Jest.</p></div>
-          <div class="toolkit-card"><h3><span>03</span> CI/CD &amp; Containers</h3><p>GitHub Actions (parallel sharding), Jenkins declarative pipelines, Azure DevOps, Docker, Docker Compose, and Git.</p></div>
-          <div class="toolkit-card"><h3><span>04</span> Performance &amp; Reporting</h3><p>k6 load &amp; SLA threshold testing, Allure Reports, ExtentReports, Jira, Azure Boards, TestRail, and automated failure triage.</p></div>
+        <div class="toolkit-layout">
+          <figure class="lifecycle-figure" data-reveal>
+            <svg viewBox="0 0 380 380" role="img" aria-label="Quality Engineering Lifecycle Ring">
+              <defs>
+                <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#38bdf8" />
+                  <stop offset="50%" stop-color="#2563eb" />
+                  <stop offset="100%" stop-color="#34d399" />
+                </linearGradient>
+              </defs>
+              <circle cx="190" cy="190" r="132" fill="none" stroke="rgba(148,163,184,0.16)" stroke-width="24" />
+              <circle cx="190" cy="190" r="132" fill="none" stroke="url(#ringGrad)" stroke-width="24" stroke-dasharray="145 20" stroke-linecap="round" />
+              <circle cx="190" cy="190" r="78" fill="#080d19" stroke="rgba(56,189,248,0.35)" stroke-width="1.5" />
+              <text x="190" y="182" text-anchor="middle" fill="#f8fafc" font-family="Manrope,sans-serif" font-weight="800" font-size="16">QUALITY</text>
+              <text x="190" y="203" text-anchor="middle" fill="#38bdf8" font-family="Manrope,sans-serif" font-weight="700" font-size="13">LIFECYCLE</text>
+              <g font-family="DM Sans,sans-serif" font-weight="700" font-size="12" fill="#f1f5f9">
+                <rect x="132" y="14" width="116" height="28" rx="14" fill="#0f172a" stroke="#38bdf8" />
+                <text x="190" y="32" text-anchor="middle">01 · Shift-Left</text>
+                <rect x="268" y="114" width="102" height="28" rx="14" fill="#0f172a" stroke="#38bdf8" />
+                <text x="319" y="132" text-anchor="middle">02 · UI &amp; a11y</text>
+                <rect x="242" y="276" width="122" height="28" rx="14" fill="#0f172a" stroke="#34d399" />
+                <text x="303" y="294" text-anchor="middle">03 · API &amp; Zod</text>
+                <rect x="24" y="276" width="118" height="28" rx="14" fill="#0f172a" stroke="#34d399" />
+                <text x="83" y="294" text-anchor="middle">04 · k6 Load</text>
+                <rect x="10" y="114" width="110" height="28" rx="14" fill="#0f172a" stroke="#2563eb" />
+                <text x="65" y="132" text-anchor="middle">05 · CI Triage</text>
+              </g>
+            </svg>
+            <figcaption>Connected quality stages from pull request to release gate.</figcaption>
+          </figure>
+          <dl class="toolkit-list" data-reveal>
+            <div class="toolkit-item"><dt><span>01</span> UI &amp; Cross-Browser Automation</dt><dd>Playwright (TypeScript &amp; JavaScript), Selenium WebDriver, Cypress, Page Object Model, Chromium/Firefox/WebKit matrices, and <code>@axe-core/playwright</code> WCAG 2.1 AA audits.</dd></div>
+            <div class="toolkit-item"><dt><span>02</span> API &amp; Contract Validation</dt><dd>REST Assured (Java), Playwright <code>APIRequestContext</code>, GraphQL, Postman, SOAP UI, Zod runtime schema checks, TestNG, JUnit, and Jest.</dd></div>
+            <div class="toolkit-item"><dt><span>03</span> CI/CD &amp; Containerization</dt><dd>GitHub Actions (parallel matrix sharding), Jenkins declarative pipelines, Azure DevOps, Docker, Docker Compose, and Git.</dd></div>
+            <div class="toolkit-item"><dt><span>04</span> Performance &amp; Reliability</dt><dd>k6 load &amp; SLA threshold scripts (<code>p95 &lt; 300ms</code>), stress/memory-leak bottleneck detection, and staging rollback smoke gates.</dd></div>
+            <div class="toolkit-item"><dt><span>05</span> Reporting &amp; Defect Governance</dt><dd>Allure Reports, ExtentReports, automated JSON failure categorization, Jira, Azure Boards, TestRail, ISTQB, and BDD Cucumber.</dd></div>
+          </dl>
         </div>
       </div>
     </section>
 
     <section class="content-section section-wrap" id="work">
-      <div class="section-heading">
+      <div class="section-heading" data-reveal>
         <p class="eyebrow">03 / SELECTED DOMAIN WORK</p>
         <h2>Quality engineering with<br><span>real-world stakes.</span></h2>
       </div>
       <div class="project-showcase">
-        <article class="project-row">
+        <article class="project-row" data-reveal>
           <div>
-            <p class="project-kicker">01. BANKING &amp; FINANCIAL SYSTEMS</p>
-            <h3>Fund Transfers &amp; Regulatory Integrity</h3>
+            <p class="project-kicker">01. BANKING &amp; FINANCIAL SYSTEMS · PNC BANK &amp; COMERICA</p>
+            <h3>Fund Transfers &amp; Transaction Integrity</h3>
             <ul class="tag-list"><li>Playwright TS</li><li>REST API</li><li>Jenkins</li><li>GitHub Actions</li></ul>
-            <p>End-to-end validation of fund transfers, account management, and loan origination workflows across Chromium, Firefox, and WebKit with release-blocking CI gates.</p>
+            <p>Architected TypeScript Playwright suites validating fund transfers, account management, and loan origination across Chromium, Firefox, and WebKit with release-blocking CI gates.</p>
             <details class="project-case">
-              <summary>View engineering focus ↗</summary>
+              <summary>View case study ↗</summary>
               <ul>
-                <li>Cross-browser Playwright POM suites with failure categorization and root-cause annotations.</li>
-                <li>REST-based backend validation verifying ledger consistency across core systems.</li>
+                <li>Verified client-to-core ledger balance consistency via REST API integration tests.</li>
+                <li>Established failure categorization dashboards with root-cause annotations for sprint reviews.</li>
               </ul>
             </details>
           </div>
@@ -137,163 +188,211 @@
               <div class="flow-node"><strong>Transfer</strong><small>Limits &amp; overdraft</small></div>
               <div class="flow-node"><strong>Ledger</strong><small>REST + GraphQL</small></div>
             </div>
-            <ul class="tag-list"><li>Playwright TS</li><li>Allure Reports</li><li>Smoke Gates</li></ul>
+            <ul class="tag-list"><li>Playwright POM</li><li>Allure Reports</li><li>Smoke Gates</li></ul>
           </div>
         </article>
 
-        <article class="project-row">
+        <article class="project-row" data-reveal>
           <div>
-            <p class="project-kicker">02. RETAIL E-COMMERCE PLATFORMS</p>
-            <h3>Catalog, Cart &amp; Multi-Step Checkout</h3>
+            <p class="project-kicker">02. RETAIL E-COMMERCE · TAILORED BRANDS &amp; TARGET</p>
+            <h3>Catalog, Cart &amp; High-Traffic Checkout</h3>
             <ul class="tag-list"><li>Playwright</li><li>Selenium</li><li>Performance</li><li>Cross-Browser</li></ul>
-            <p>Responsive UI automation for catalog browsing, cart state, promo codes, and checkout flows designed to catch regressions before peak retail events.</p>
+            <p>End-to-end UI automation for catalog browsing, cart state, promo codes, and multi-step checkout paired with sustained-load performance testing before peak seasonal events.</p>
             <details class="project-case">
-              <summary>View engineering focus ↗</summary>
+              <summary>View case study ↗</summary>
               <ul>
-                <li>Boundary and error-handling coverage beyond happy-path checkout scenarios.</li>
-                <li>Systematic triage separating application defects from environmental flakiness.</li>
+                <li>Expanded coverage beyond happy paths to boundary pricing, promo rules, and error handling.</li>
+                <li>Systematically separated application defects from environmental flakiness across release cycles.</li>
               </ul>
             </details>
           </div>
           <div class="flow-panel">
             <p class="project-kicker">CHECKOUT PIPELINE</p>
-            <h4>Consistent pricing and state.</h4>
+            <h4>Consistent pricing &amp; resilience.</h4>
             <div class="flow-steps">
-              <div class="flow-node"><strong>Catalog</strong><small>Cart state</small></div>
+              <div class="flow-node"><strong>Catalog</strong><small>Responsive UI</small></div>
               <div class="flow-node"><strong>Promos</strong><small>Boundary rules</small></div>
-              <div class="flow-node"><strong>Debit</strong><small>Balance sync</small></div>
+              <div class="flow-node"><strong>Load</strong><small>k6 SLA checks</small></div>
             </div>
-            <ul class="tag-list"><li>k6 SLA</li><li>WCAG 2.1 AA</li><li>Docker</li></ul>
+            <ul class="tag-list"><li>Parallel Sharding</li><li>WCAG 2.1 AA</li><li>Docker</li></ul>
           </div>
         </article>
       </div>
     </section>
 
-    <section class="content-section section-wrap" id="projects">
-      <div class="section-heading">
-        <p class="eyebrow">04 / FEATURED OPEN-SOURCE PROJECT</p>
-        <h2>FinPay Quality <span>Engineering Platform.</span></h2>
-      </div>
-      <div class="project-row">
-        <div>
-          <p class="project-kicker">GITHUB · JOSEPH12541/JOSEPH_CHALLANGE</p>
-          <h3>Self-Contained Banking &amp; Retail Test Suite</h3>
-          <p>Built a Node.js banking/checkout app paired with Playwright TypeScript UI/a11y tests, REST + Zod + GraphQL API contracts, a Java REST Assured module, k6 load tests, and sharded GitHub Actions + Jenkins pipelines.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="https://github.com/joseph12541/Joseph_Challange/tree/main/finpay-quality-platform" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
-            <a class="button button-secondary" href="files/Portfolio_Results_Summary.pdf" download>Download Results PDF ↓</a>
+    <section class="alt-section" id="projects">
+      <div class="section-wrap">
+        <div class="section-topline" data-reveal>
+          <div class="section-heading">
+            <p class="eyebrow">04 / FEATURED OPEN-SOURCE PROJECT</p>
+            <h2>FinPay Quality <span>Engineering Platform.</span></h2>
+          </div>
+          <a class="text-link" href="https://github.com/josephavinash2022/Joseph_Challange/tree/main/finpay-quality-platform" target="_blank" rel="noopener noreferrer">Open source repository ↗</a>
+        </div>
+
+        <div class="project-row" data-reveal>
+          <div>
+            <p class="project-kicker">SELF-CONTAINED APP + FULL-PYRAMID TEST SUITE</p>
+            <h3>Banking &amp; Retail Commerce QA Platform</h3>
+            <p>Built a zero-dependency Node.js banking and checkout web app with REST and GraphQL endpoints so tests run deterministically via <code>/api/test/reset</code> — no flaky third-party demo sites.</p>
+            <ul class="resume-points">
+              <li><strong>19 / 19 checks passing</strong> in <code>12.1s</code> (0 failures, 0 flaky)</li>
+              <li><strong>UI &amp; Accessibility:</strong> Playwright POM, <code>storageState</code> auth, 0 WCAG 2.1 AA violations</li>
+              <li><strong>API &amp; Java Parity:</strong> REST + Zod runtime schemas, GraphQL ledger queries, plus Java 17 REST Assured + TestNG</li>
+              <li><strong>CI/CD &amp; Triage:</strong> Sharded GitHub Actions, <code>Jenkinsfile</code>, Docker Compose, k6 load script, and 26 Allure artifacts</li>
+            </ul>
+            <div class="hero-actions">
+              <a class="button button-primary" href="https://github.com/josephavinash2022/Joseph_Challange/tree/main/finpay-quality-platform" target="_blank" rel="noopener noreferrer">View Code on GitHub ↗</a>
+              <a class="button button-secondary" href="files/Portfolio_Results_Summary.pdf" download>Results Summary PDF ↓</a>
+            </div>
+          </div>
+
+          <div class="gallery-card">
+            <div class="gallery-tabs" role="tablist" aria-label="FinPay application screenshots">
+              <button type="button" class="gallery-tab active" role="tab" aria-selected="true"
+                data-src="files/projects/finpay/01_banking_dashboard.png"
+                data-alt="FinPay Banking Dashboard and Fund Transfer UI"
+                data-caption="1. Banking Dashboard & Fund Transfers — Checking/Savings balances, $10k regulatory limit, and overdraft checks.">
+                Banking Dashboard
+              </button>
+              <button type="button" class="gallery-tab" role="tab" aria-selected="false"
+                data-src="files/projects/finpay/02_retail_checkout.png"
+                data-alt="FinPay Retail Store and Checkout UI"
+                data-caption="2. Retail Store & Checkout — Multi-item cart, SAVE10/VIP25 promo validation, and checking account debit.">
+                Retail Checkout
+              </button>
+              <button type="button" class="gallery-tab" role="tab" aria-selected="false"
+                data-src="files/projects/finpay/03_transaction_ledger.png"
+                data-alt="FinPay Transaction Ledger UI"
+                data-caption="3. Transaction Ledger — End-to-end audit trail cross-checked against /graphql and REST endpoints.">
+                Transaction Ledger
+              </button>
+            </div>
+            <div class="gallery-frame">
+              <img id="finpay-gallery-img" src="files/projects/finpay/01_banking_dashboard.png" alt="FinPay Banking Dashboard and Fund Transfer UI" />
+            </div>
+            <p id="finpay-gallery-caption" class="gallery-caption">1. Banking Dashboard &amp; Fund Transfers — Checking/Savings balances, $10k regulatory limit, and overdraft checks.</p>
           </div>
         </div>
-        <div class="flow-panel">
-          <p class="project-kicker">OBSERVED VERIFICATION</p>
-          <h4>19 / 19 Passing · 12.1s · 0 Flaky</h4>
-          <ul class="resume-points">
-            <li><code>tsc --noEmit</code> passed (exit 0)</li>
-            <li>4/4 Auth &amp; Smoke + 7/7 Regression passed</li>
-            <li>6/6 REST (Zod) &amp; GraphQL API checks passed</li>
-            <li>2/2 WCAG 2.1 AA axe-core scans passed (0 violations)</li>
-            <li>26 Allure result artifacts + triage summary generated</li>
-          </ul>
-        </div>
-      </div>
 
-      <ol class="workflow-steps">
-        <li><h3>1. Requirements</h3><p>Translate compliance &amp; user stories into testable criteria.</p></li>
-        <li><h3>2. API Contracts</h3><p>Validate REST &amp; GraphQL schemas with Zod before UI runs.</p></li>
-        <li><h3>3. UI &amp; a11y</h3><p>Playwright POM + axe-core WCAG 2.1 AA checks.</p></li>
-        <li><h3>4. Load &amp; SLA</h3><p>k6 scripts enforcing p95 &lt; 300ms and &lt;1% errors.</p></li>
-        <li><h3>5. CI &amp; Triage</h3><p>Sharded Actions, Allure artifacts, and failure categorization.</p></li>
-      </ol>
+        <ol class="workflow-steps" data-reveal>
+          <li><h3>1. Requirements</h3><p>Translate compliance &amp; user stories into testable acceptance criteria.</p></li>
+          <li><h3>2. API Contracts</h3><p>Validate REST &amp; GraphQL payloads with Zod before browser tests run.</p></li>
+          <li><h3>3. UI &amp; a11y</h3><p>Playwright POM suites plus automated WCAG 2.1 AA axe-core scans.</p></li>
+          <li><h3>4. Load &amp; SLA</h3><p>k6 scripts enforcing p95 &lt; 300ms latency and &lt;1% failure rate.</p></li>
+          <li><h3>5. CI &amp; Triage</h3><p>Sharded GitHub Actions, Allure artifacts, and root-cause categorization.</p></li>
+        </ol>
+      </div>
     </section>
 
-    <section class="skills-section" id="experience">
-      <div class="section-wrap">
+    <section class="content-section section-wrap" id="experience">
+      <div class="section-topline" data-reveal>
         <div class="section-heading">
-          <p class="eyebrow">05 / CAREER TIMELINE</p>
-          <h2>12.2+ years of <span>delivery.</span></h2>
+          <p class="eyebrow">05 / THE PATH SO FAR</p>
+          <h2>Experience that <span>keeps growing.</span></h2>
         </div>
-        <div class="timeline">
-          <article class="timeline-item">
-            <div class="timeline-date">MAY 2026 — PRESENT</div>
-            <div class="timeline-title">
-              <h3>Senior Quality Engineering Automation Engineer</h3>
-              <span>PNC Bank · Dallas, TX</span>
-              <ul class="resume-points">
-                <li>Architected Playwright + TypeScript framework for fund transfers, account management, and loan origination.</li>
-                <li>Integrated regression/smoke gates into Jenkins &amp; GitHub Actions with REST API validation and cross-browser coverage.</li>
-              </ul>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-date">FEB 2024 — APR 2026</div>
-            <div class="timeline-title">
-              <h3>Quality Engineering Automation Engineer</h3>
-              <span>Tailored Brands · Houston, TX</span>
-              <ul class="resume-points">
-                <li>Automated retail e-commerce catalog, cart, and multi-step checkout workflows using Playwright across major browsers.</li>
-                <li>Partnered on edge-case acceptance criteria and refined suite reliability by separating defects from flakiness.</li>
-              </ul>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-date">APR 2022 — FEB 2024</div>
-            <div class="timeline-title">
-              <h3>Senior QA Automation Engineer</h3>
-              <span>BCBS, USA · Jacksonville, FL</span>
-              <ul class="resume-points">
-                <li>Led Playwright (JavaScript) automation for healthcare enrollment, claims status, and provider search portals with HIPAA-relevant checks.</li>
-                <li>Validated claims processing and eligibility APIs against downstream systems.</li>
-              </ul>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-date">JAN 2019 — MAR 2022</div>
-            <div class="timeline-title">
-              <h3>Sr Software Development Engineer in Test (SDET)</h3>
-              <span>Target · MN</span>
-              <ul class="resume-points">
-                <li>Designed modular Selenium frameworks supporting parallel distributed execution and conducted load/memory-leak testing.</li>
-                <li>Mentored junior QA engineers on framework architecture and debugging.</li>
-              </ul>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-date">AUG 2016 — DEC 2018</div>
-            <div class="timeline-title">
-              <h3>Software Development Engineer in Test (SDET)</h3>
-              <span>Comerica Bank · New York, NY</span>
-              <ul class="resume-points">
-                <li>Maintained core banking regression suites for account opening, transaction processing, and statement generation.</li>
-              </ul>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-date">AUG 2014 — DEC 2015</div>
-            <div class="timeline-title">
-              <h3>Associate Software Engineer</h3>
-              <span>Genpact · Hyderabad, TS</span>
-              <ul class="resume-points">
-                <li>Contributed to software development, unit testing, defect reporting, and release validation.</li>
-              </ul>
-            </div>
-          </article>
+        <a class="text-link" href="files/Joseph_Avinash_Reddy_Yeruva_Resume.pdf" download>Download full resume ↓</a>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item" data-reveal>
+          <div class="timeline-date">MAY 2026 — PRESENT</div>
+          <div class="timeline-title">
+            <h3>Senior Quality Engineering Automation Engineer</h3>
+            <span>PNC Bank · Dallas, TX</span>
+            <ul class="resume-points">
+              <li>Architected a Playwright + TypeScript framework covering fund transfers, account management, and loan origination with Page Object Model patterns.</li>
+              <li>Integrated regression and smoke gates into Jenkins and GitHub Actions; built REST API checks and cross-browser configurations across Chromium, Firefox, and WebKit.</li>
+            </ul>
+            <div class="tag-list"><span>Playwright</span><span>TypeScript</span><span>Jenkins</span><span>GitHub Actions</span><span>REST API</span></div>
+          </div>
+        </article>
+        <article class="timeline-item" data-reveal>
+          <div class="timeline-date">FEB 2024 — APR 2026</div>
+          <div class="timeline-title">
+            <h3>Quality Engineering Automation Engineer</h3>
+            <span>Tailored Brands · Houston, TX</span>
+            <ul class="resume-points">
+              <li>Developed end-to-end Playwright scripts for retail catalog browsing, cart management, and multi-step checkout flows across responsive web interfaces.</li>
+              <li>Partnered with developers and QA to expand boundary/error coverage and distinguish real defects from environmental flakiness.</li>
+            </ul>
+            <div class="tag-list"><span>Playwright</span><span>E-Commerce</span><span>Cross-Browser</span><span>Smoke Suites</span></div>
+          </div>
+        </article>
+        <article class="timeline-item" data-reveal>
+          <div class="timeline-date">APR 2022 — FEB 2024</div>
+          <div class="timeline-title">
+            <h3>Senior QA Automation Engineer</h3>
+            <span>BCBS, USA · Jacksonville, FL</span>
+            <ul class="resume-points">
+              <li>Led Playwright (JavaScript) automation for healthcare member portals (enrollment, claims status, provider search) with HIPAA-relevant data validations.</li>
+              <li>Performed API testing and backend integration checks for claims processing and eligibility verification services.</li>
+            </ul>
+            <div class="tag-list"><span>Playwright JS</span><span>Healthcare / HIPAA</span><span>API Integration</span></div>
+          </div>
+        </article>
+        <article class="timeline-item" data-reveal>
+          <div class="timeline-date">JAN 2019 — MAR 2022</div>
+          <div class="timeline-title">
+            <h3>Sr Software Development Engineer in Test (SDET)</h3>
+            <span>Target · MN</span>
+            <ul class="resume-points">
+              <li>Designed modular Selenium frameworks supporting parallel distributed execution and ran performance/memory-leak testing ahead of peak retail events.</li>
+              <li>Mentored junior QA engineers in framework architecture, coding standards, and root-cause debugging.</li>
+            </ul>
+            <div class="tag-list"><span>Selenium</span><span>Performance</span><span>Parallel Execution</span><span>Mentoring</span></div>
+          </div>
+        </article>
+        <article class="timeline-item" data-reveal>
+          <div class="timeline-date">AUG 2016 — DEC 2018</div>
+          <div class="timeline-title">
+            <h3>Software Development Engineer in Test (SDET)</h3>
+            <span>Comerica Bank · New York, NY</span>
+            <ul class="resume-points">
+              <li>Maintained core banking regression suites for account opening, transaction processing, and statement generation across mainframe-integrated systems.</li>
+            </ul>
+            <div class="tag-list"><span>Core Banking</span><span>Regression</span><span>Failure Analysis</span></div>
+          </div>
+        </article>
+        <article class="timeline-item" data-reveal>
+          <div class="timeline-date">AUG 2014 — DEC 2015</div>
+          <div class="timeline-title">
+            <h3>Associate Software Engineer</h3>
+            <span>Genpact · Hyderabad, TS</span>
+            <ul class="resume-points">
+              <li>Contributed to software development, unit testing, defect reporting, test environment setup, and release validation.</li>
+            </ul>
+            <div class="tag-list"><span>Unit Testing</span><span>SDLC</span><span>Defect Tracking</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="edu-grid" data-reveal>
+        <div class="edu-card">
+          <p class="project-kicker">EDUCATION</p>
+          <h3>Bachelor’s Degree</h3>
+          <p>Mallineni Perumallu Education Engineering &amp; Technology — MPES</p>
+        </div>
+        <div class="edu-card">
+          <p class="project-kicker">CERTIFICATIONS</p>
+          <h3>Verified QA &amp; Java Credentials</h3>
+          <p>ISTQB Certified · Sun Java Certified Professional · Expert in using BDD with Cucumber</p>
         </div>
       </div>
     </section>
 
     <section class="contact-section" id="contact">
       <div class="section-wrap contact-grid">
-        <div>
+        <div data-reveal>
           <p class="eyebrow">06 / GET IN TOUCH</p>
           <h2>Let’s make your next release <span>dependable.</span></h2>
-          <p class="hero-description">Available for Senior QA Automation, Lead SDET, and Quality Engineering roles. Education: Bachelor’s (MPES) · Certifications: ISTQB Certified, Sun Java Certified Professional, Expert in using BDD with Cucumber.</p>
+          <p class="hero-description">Open to Senior QA Automation Engineer, Lead SDET, and Quality Engineering Architect roles. Feel free to reach out directly.</p>
         </div>
-        <div class="contact-panel">
+        <div class="contact-panel" data-reveal>
           <span class="project-kicker">CONTACT JOSEPH AVINASH</span>
           <a class="email-link" href="mailto:avinashyeruva541@gmail.com">avinashyeruva541@gmail.com ↗</a>
           <a href="tel:+19784896638">+1 978-489-6638</a>
           <a href="https://www.linkedin.com/in/avinash-reddy-/" target="_blank" rel="noopener noreferrer">linkedin.com/in/avinash-reddy- ↗</a>
-          <a href="https://github.com/joseph12541/Joseph_Challange" target="_blank" rel="noopener noreferrer">github.com/joseph12541/Joseph_Challange ↗</a>
+          <a href="https://github.com/josephavinash2022" target="_blank" rel="noopener noreferrer">github.com/josephavinash2022 ↗</a>
           <button class="copy-email" type="button">Copy email address</button>
         </div>
       </div>
